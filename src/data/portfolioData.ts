@@ -3,9 +3,9 @@ import { PortfolioData } from '../types/portfolio';
 export const portfolioData: PortfolioData = {
   hero: {
     name: 'Fawwas Nawwaf Sabil',
-    role: 'Web Developer & System Analyst',
+    role: 'System Analysis · Software Testing · Web Development',
     status: 'Fresh from the oven!',
-    about: 'Informatics Engineer ◦ Web Development ◦ System Analyst',
+    about: 'Interested in analyzing systems, understanding user requirements, and improving software quality through testing and structured problem-solving.',
     education: 'Pasundan University Bandung ◦ GPA 3.72/4.00 ◦ Class of 2026',
     ctaText: '',
     links: {
@@ -47,7 +47,7 @@ export const portfolioData: PortfolioData = {
         link: 'https://cosmic-bunny.rezaa.me/',
         repository: 'https://github.com/FawwasSabil25/cosmic-bunny',
       },
-      order: 2,
+      order: 3,
     },
     {
       id: '3',
@@ -63,25 +63,25 @@ export const portfolioData: PortfolioData = {
         link: '#',
         repository: 'https://github.com/FawwasSabil25/Troopers'
       },
-      order: 3,
+      order: 2,
     },
   ],
   skills: {
     frontend: {
       title: 'Web Development',
-      items: ['React / Next.js', 'Laravel / PHP', 'TypeScript', 'HTML5 / CSS3', 'Responsive Design', 'State Management', 'REST APIs', 'Accessibility (WCAG)'],
+      items: ['Laravel', 'React', 'Next.js', 'TypeScript', 'PHP', 'JavaScript', 'Tailwind CSS'],
     },
     systemAnalysis: {
-      title: 'System Analysis & Architecture',
-      items: ['Requirements Gathering', 'Flow Diagrams', 'System Documentation', 'SRS & UML Modeling', 'Usability Testing', 'Work System Framework', 'Fishbone Diagram'],
+      title: 'System Analysis',
+      items: ['System Requirements Specification (SRS)', 'Unified Modeling Language (UML)', 'Work System Framework (WSF)', 'Business Process Analysis', 'Manual UI Testing', 'Test Case Execution', 'Usability Testing', 'Test Findings Documentation'],
     },
     language: { 
       title: 'Language Proficiency',
       items: ['English (533 TOEFL)', 'Indonesian (Native)'],
     },
     tools: {
-      title: 'Core Tools & Foundations',
-      items: ['Git & Version Control', 'Figma / Design Tools', 'Terminal / CLI', 'CI/CD Fundamentals', 'Agile Methodologies'],
+      title: 'Tools & Productivity',
+      items: ['Git', 'GitHub', 'Figma', 'Draw.io', 'Microsoft Excel', 'Microsoft PowerPoint', 'Microsoft Word', 'Google Sheets'],
     },
   },
   experience: [
